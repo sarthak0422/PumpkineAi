@@ -1,0 +1,25 @@
+Prompt:
+pi what is the formula of a circle
+
+Response:
+The formula for the area of a circle is:
+
+**Area = π * r²**
+
+Where:
+
+*   **π (pi)** is a mathematical constant approximately equal to 3.14159
+*   **r** is the radius of the circle (the distance from the center of the circle to any point on its edge)
+
+And the circumference of a circle is:
+
+**Circumference = 2 * π * r** 
+
+Or, if you know the diameter (which is twice the radius):
+
+**Circumference = π * d**
+
+Let me know if you'd like an example or have any other questions about circles! 😊
+
+
+
