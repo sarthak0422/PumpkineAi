@@ -73,4 +73,4 @@ python gui.py
 ```
 ## 🖼️ Preview
 
-![PumpkinAI UI]()
+![PumpkinAI UI](https://github.com/sarthak0422/portfolio/blob/4bc1fbb4f998806dc9d057c860462067688b3acd/public/assets/pumpkinai.png)
